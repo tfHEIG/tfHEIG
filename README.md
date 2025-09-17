@@ -1,4 +1,11 @@
-## Hi there 👋
+# Hi there 👋
+
+I’m a student at **HEIG-VD (Haute École d'Ingénierie et de Gestion du Canton de Vaud)**, currently studying **Information and Communication Technologies (ICT) with a specialization in Cybersecurity**.  
+
+## 🔐 About Me
+- 🎓 Bachelor student in ICT – Security at HEIG-VD  
+- 💻 Passionate about cybersecurity, networks, and software development  
+- 🚀 Always learning and exploring new technologies  
 
 <!--
 **tfHEIG/tfHEIG** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
